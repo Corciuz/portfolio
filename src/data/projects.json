@@ -608,12 +608,12 @@
      "rows": [
       [
        "15,000 dots",
-       "–",
+       "Freezes",
        "201 FPS, 157 MB"
       ],
       [
        "40,000 dots",
-       "–",
+       "Freezes",
        "80 FPS, 157 MB"
       ]
      ]
@@ -654,12 +654,12 @@
       "rows": [
        [
         "15.000 nokta",
-        "–",
+        "Donuyor",
         "201 FPS, 157 MB"
        ],
        [
         "40.000 nokta",
-        "–",
+        "Donuyor",
         "80 FPS, 157 MB"
        ]
       ]

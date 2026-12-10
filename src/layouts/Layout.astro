@@ -1,0 +1,45 @@
+---
+import "../styles/global.css";
+import { t } from "../i18n";
+const { lang, alt, title } = Astro.props;
+const s = t[lang]; const b = lang === "tr" ? "/tr" : "";
+const pageTitle = title ? `${title} | Ozan Turp` : `Ozan Turp | ${s.role}`;
+const desc = s.intro;
+---
+<html lang={lang}>
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{pageTitle}</title><meta name="description" content={desc} />
+<meta property="og:title" content={pageTitle} /><meta property="og:description" content={desc} />
+<link rel="icon" href="/mascot.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <a class="logo" href={b + "/"}>corciuz</a>
+ <nav>
+  <a href={b + "/about/"}>{s.nav[0]}</a><a href={b + "/projects/"}>{s.nav[1]}</a><a href={b + "/contact/"}>{s.nav[2]}</a>
+  <a class="lang" href={alt}>{lang === "en" ? "TR" : "EN"}</a>
+ </nav>
+</header>
+<main id="main"><slot /></main>
+<footer>© 2026 Ozan Turp. {s.footer}</footer>
+<img id="pal" src="/mascot.svg" alt="" width="56" height="56" />
+<script>
+const pal = document.getElementById("pal");
+if (pal && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let x = innerWidth - 80, y = innerHeight - 80, tx = x, ty = y, sit = false, dir = 1;
+  addEventListener("mousemove", (e) => { if (!sit) { tx = e.clientX + 22; ty = e.clientY + 22; } });
+  pal.addEventListener("click", () => { sit = !sit; pal.classList.toggle("sit", sit); if (sit) { tx = innerWidth - 80; ty = innerHeight - 80; } });
+  const loop = () => {
+    const dx = tx - x; x += dx * 0.08; y += (ty - y) * 0.08;
+    if (Math.abs(dx) > 2) dir = dx > 0 ? 1 : -1;
+    pal.style.transform = `translate(${x}px,${y}px) scaleX(${dir})`;
+    requestAnimationFrame(loop);
+  };
+  loop();
+}
+</script>
+</body></html>

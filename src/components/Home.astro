@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Featured from "./Featured.astro";
+import projects from "../data/projects.json";
+import { t } from "../i18n";
+const { lang } = Astro.props; const s = t[lang]; const b = lang === "tr" ? "/tr" : "";
+---
+<Layout lang={lang} alt={lang === "tr" ? "/" : "/tr/"}>
+<section class="wrap hero">
+ <div>
+  <h1>Ozan Turp</h1>
+  <p class="role">{s.role}</p>
+  <p class="lead">{s.intro}</p>
+  <a class="btn" href={b + "/projects/"}>{s.seeProjects}</a><a class="btn ghost" href={b + "/contact/"}>{s.getInTouch}</a>
+ </div>
+ <img class="portrait" src="/portrait.jpg" alt="Ozan Turp" width="280" height="280" />
+</section>
+<div class="wrap tags">{s.skills.map((x) => <span>{x}</span>)}</div>
+<section class="wrap">
+ <div class="row"><h2>{s.featured}</h2><a href={b + "/projects/"}>{s.viewAll}</a></div>
+ <Featured items={projects.slice(0, 4)} lang={lang} />
+</section>
+</Layout>

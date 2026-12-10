@@ -1,0 +1,33 @@
+---
+import Card from "./Card.astro";
+const { items, lang } = Astro.props;
+---
+<div class="carousel">
+ <button class="nav prev" type="button" aria-label="Previous">‹</button>
+ <div class="track" id="track">
+  {items.map((p) => <div class="slide"><Card p={p} lang={lang} /></div>)}
+  {items.map((p) => <div class="slide" aria-hidden="true"><Card p={p} lang={lang} tab={false} /></div>)}
+ </div>
+ <button class="nav next" type="button" aria-label="Next">›</button>
+</div>
+<script>
+const track = document.getElementById("track");
+if (track) {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let pos = 0, paused = false, last = performance.now(), timer;
+  const half = () => track.scrollWidth / 2;
+  const stepPx = () => (track.querySelector(".slide") as HTMLElement).offsetWidth + 18;
+  const tick = (now) => {
+    const dt = now - last; last = now;
+    if (!paused && !reduce) { pos += 0.025 * dt; if (pos >= half()) pos -= half(); track.scrollLeft = pos; }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+  ["mouseenter", "focusin", "touchstart"].forEach((e) => track.addEventListener(e, () => { paused = true; }));
+  ["mouseleave", "focusout", "touchend"].forEach((e) => track.addEventListener(e, () => { pos = track.scrollLeft; paused = false; }));
+  track.addEventListener("scroll", () => { if (paused) pos = track.scrollLeft; });
+  const go = (dir) => { paused = true; clearTimeout(timer); track.scrollBy({ left: dir * stepPx(), behavior: "smooth" }); timer = setTimeout(() => { pos = track.scrollLeft; paused = false; }, 900); };
+  document.querySelector(".carousel .prev")?.addEventListener("click", () => go(-1));
+  document.querySelector(".carousel .next")?.addEventListener("click", () => go(1));
+}
+</script>

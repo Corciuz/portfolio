@@ -1,0 +1,7 @@
+---
+const { p, lang, tab } = Astro.props; const b = lang === "tr" ? "/tr" : "";
+---
+<a class="card" href={`${b}/projects/${p.slug}/`} tabindex={tab === false ? -1 : undefined}>
+ <div class="thumb">{p.images && <img src={p.images[0]} alt="" loading="lazy" />}{p.award && <span class="badge">{p.award[lang]}</span>}</div>
+ <div class="b"><h3>{p.title}</h3><p>{p.pitch[lang]}</p>{p.tech.length > 0 && <div class="tech">{p.tech.slice(0, 4).map((x) => <span>{x}</span>)}</div>}</div>
+</a>

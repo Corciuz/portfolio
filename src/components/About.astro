@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { t, edu, certs } from "../i18n";
+const { lang } = Astro.props; const s = t[lang];
+---
+<Layout lang={lang} title={s.nav[0]} alt={lang === "tr" ? "/about/" : "/tr/about/"}>
+<section class="wrap">
+ <h2>{s.storyH}</h2>
+ <ul class="steps">{s.story.map((r) => <li><b>{r[0]}</b><span>{r[1]}</span></li>)}</ul>
+ <p class="off">{s.games}</p>
+</section>
+<section class="wrap">
+ <h2>{s.eduH}</h2>
+ {edu.map((e) => <div class="entry"><b>{e.name}</b><span>{e.school} · {e.years[lang]}</span></div>)}
+</section>
+<section class="wrap">
+ <h2>{s.certH}</h2>
+ {certs.map((c) => <div class="entry"><b>{c.name}</b><span>{c.by} · {c.when[lang]} · <a href={c.url}>{s.viewCert}</a></span></div>)}
+</section>
+<section class="wrap">
+ <h2>{s.offH}</h2>
+ <p class="off">{s.off}</p>
+ <a class="btn" href="/Ozan-Turp-CV.pdf" style="margin-top:18px">{s.cv}</a>
+</section>
+</Layout>

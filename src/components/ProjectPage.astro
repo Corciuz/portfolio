@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { t } from "../i18n";
+const { lang, p } = Astro.props; const s = t[lang]; const b = lang === "tr" ? "/tr" : "";
+const d = lang === "tr" && p.tr ? { ...p, ...p.tr } : p;
+const built = p.built ? p.built[lang] : [];
+const imgs = p.images ?? [];
+---
+<Layout lang={lang} title={p.title} alt={`${lang === "tr" ? "" : "/tr"}/projects/${p.slug}/`}>
+<section class="wrap proj">
+ <a href={b + "/projects/"}>{s.back}</a>
+ <h1 style="font-size:clamp(2.6rem,7vw,4.5rem);margin-top:18px">{p.title}</h1>
+ <p class="lead">{p.pitch[lang]}</p>
+ {p.award && <p class="award">{p.award[lang]}</p>}
+ {p.tech.length > 0 && <div class="chips">{p.tech.map((x) => <span class="chip">{x}</span>)}</div>}
+ {imgs.length > 0 && <div class="gallery">{imgs.map((src, i) => <img src={src} alt={`${p.title} screenshot ${i + 1}`} loading="lazy" />)}</div>}
+ {d.desc && d.desc.map((x) => <p>{x}</p>)}
+ {d.sections && d.sections.map((sec) => <><h3>{sec.h}</h3>{sec.text && <p>{sec.text}</p>}{sec.table && <div class="tbl"><table><thead><tr>{sec.table.head.map((h) => <th>{h}</th>)}</tr></thead><tbody>{sec.table.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody></table></div>}{sec.items && <ul>{sec.items.map((x) => <li>{x}</li>)}</ul>}</>)}
+ {(d.role || built.length > 0) && <h2 style="margin-top:36px">{s.builtH}</h2>}
+ {d.role && d.role.map((x) => <p>{x}</p>)}
+ {built.length > 0 && <ul>{built.map((r) => <li>{r}</li>)}</ul>}
+ {d.result && <><h3>{s.resultH}</h3><p>{d.result.text}</p><div class="links">{d.result.links.map((l) => <a href={l.url}>{l.label}</a>)}</div></>}
+ {(p.url || p.github) && <p>{p.url && <a class="btn" href={p.url}>{s.play}</a>}{p.github && <a class="btn ghost" href={p.github}>{s.gh}</a>}</p>}
+</section>
+</Layout>

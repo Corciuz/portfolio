@@ -1,0 +1,991 @@
+[
+ {
+  "slug": "fail-apart",
+  "title": "Fail Apart",
+  "url": "https://futuregames.itch.io/fail-apart",
+  "pitch": {
+   "en": "A co-op fever-dream 3D platformer in which two players control one body.",
+   "tr": "İki oyuncunun tek bir bedeni kontrol ettiği, iki kişilik 3D platform oyunu."
+  },
+  "award": {
+   "en": "1st place at FutureGames Warsaw Jury Day",
+   "tr": "FutureGames Varşova Jury Day birincisi"
+  },
+  "tech": [
+   "Unreal Engine 5.6.1",
+   "C++",
+   "Blueprints",
+   "FMOD",
+   "Git",
+   "Jira"
+  ],
+  "images": [
+   "/img/fail-apart-1.webp",
+   "/img/fail-apart-2.webp",
+   "/img/fail-apart-3.webp",
+   "/img/fail-apart-4.webp"
+  ],
+  "desc": [
+   "Fail Apart is a co-op fever-dream 3D platformer in which two players control one body.",
+   "Your job is to escape the madness by solving puzzles, overcoming hurdles, and making it to the end as one using unique mechanics and chaotic teamwork.",
+   "Featuring absurd co-op gameplay, surreal worlds, and plenty of unexpected and shareable moments, this is a platforming experience where your greatest obstacle is the person playing next to you."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Shared control: One player navigates with the upper body, the other controls movement with the lower body.",
+     "Surreal mechanics: Split to solve puzzles and overcome obstacles, stitch back together to escape the rabbit hole.",
+     "Constant collaboration: Success depends on timing, coordination, and communication, which can make or break friendships.",
+     "Failure creates comedy: Mistakes are part of the fun!",
+     "Fever-dream discovery: Explore 5 different worlds where each level introduces strange visuals and surprising interactions."
+    ]
+   }
+  ],
+  "role": [
+   "I worked as a Programmer on Fail Apart, built in Unreal Engine 5.6.1 using C++ and Blueprints.",
+   "I was mainly responsible for the checkpoint system, wall climbing, the kick mechanic, the respawn mechanic and version control. I also worked with sound in FMOD and created animations for the credits and the main menu.",
+   "I collaborated with the team using Git/GitHub for version control and Jira for task tracking."
+  ],
+  "result": {
+   "text": "This was the 3rd game project of my Game Programming course at FutureGames Warsaw. It took 8 weeks in total, and out of 12 groups of 12-13 people, Fail Apart was selected 1st place on Jury Day.",
+   "links": [
+    {
+     "label": "Jury Day post",
+     "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+    }
+   ]
+  },
+  "tr": {
+   "desc": [
+    "Fail Apart, iki oyuncunun tek bir bedeni kontrol ettiği, ateşli bir rüyayı andıran kooperatif 3D platform oyunudur.",
+    "Görevin; bulmacaları çözerek, engelleri aşarak ve eşsiz mekanikler ile kaotik takım çalışmasını kullanarak bu delilikten tek beden olarak kaçıp sona ulaşmak.",
+    "Absürt kooperatif oynanış, gerçeküstü dünyalar ve bolca beklenmedik, paylaşmalık an sunan bu platform deneyiminde en büyük engelin, yanında oynayan kişi."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Ortak kontrol: Bir oyuncu üst bedeni yönlendirir, diğeri alt bedenin hareketini kontrol eder.",
+      "Gerçeküstü mekanikler: Bulmacaları çözmek ve engelleri aşmak için ayrıl, tavşan deliğinden kaçmak için yeniden birleş.",
+      "Sürekli iş birliği: Başarı zamanlamaya, koordinasyona ve iletişime bağlı; bu da arkadaşlıkları kurtarabilir ya da bitirebilir.",
+      "Başarısızlık komedi yaratır: Hatalar eğlencenin parçası!",
+      "Ateşli rüya keşfi: Her seviyenin garip görseller ve sürpriz etkileşimler sunduğu 5 farklı dünyayı keşfet."
+     ]
+    }
+   ],
+   "role": [
+    "Fail Apart'ta Programcı olarak çalıştım; oyun Unreal Engine 5.6.1 ile C++ ve Blueprints kullanılarak yapıldı.",
+    "Başlıca sorumluluklarım checkpoint sistemi, duvara tırmanma, tekme mekaniği, yeniden doğma (respawn) mekaniği ve sürüm kontrolüydü. Ayrıca FMOD ile ses üzerinde çalıştım ve jenerik ile ana menü için animasyonlar hazırladım.",
+    "Takımla sürüm kontrolü için Git/GitHub, görev takibi için Jira kullanarak iş birliği yaptım."
+   ],
+   "result": {
+    "text": "Bu, FutureGames Varşova'daki Oyun Programlama kursumun 3. oyun projesiydi. Toplam 8 hafta sürdü ve her biri 12-13 kişilik 12 grup arasından Fail Apart, Jury Day'de 1. seçildi.",
+    "links": [
+     {
+      "label": "Jury Day post",
+      "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "slug": "labrun",
+  "title": "Labrun",
+  "url": "https://futuregames.itch.io/labrun",
+  "pitch": {
+   "en": "A brutally addictive endless runner where you escape evil scientists' experiments by fusing animals.",
+   "tr": "Kötü bilim insanlarının deneylerinden hayvanları birleştirerek kaçtığın, çok bağımlılık yapıcı bir sonsuz koşu oyunu."
+  },
+  "award": {
+   "en": "3rd place at FutureGames Warsaw",
+   "tr": "FutureGames Varşova 3.lüğü"
+  },
+  "tech": [
+   "Unity",
+   "C#",
+   "Git",
+   "Jira"
+  ],
+  "images": [
+   "/img/labrun-1.webp",
+   "/img/labrun-2.webp",
+   "/img/labrun-3.webp",
+   "/img/labrun-4.webp"
+  ],
+  "desc": [
+   "Run. Jump. Survive.",
+   "Escape the evil scientists' cruel experiments in this brutally addictive endless runner! Race through 3 different biomes: tundra ice, desert sands and a tangled forest.",
+   "Dodge deadly obstacles with unique animal fusion abilities. Combine 2 animals to unlock abilities, collect coins, upgrade your skill tree and smash your high score."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "3 unique biomes: each with distinct visuals and obstacles",
+     "Animal fusion system: mix 2 animals for game-changing abilities",
+     "Procedural obstacles: never the same run twice",
+     "Collect coins and progress the skill tree: upgrade the animals"
+    ]
+   },
+   {
+    "h": "Controls",
+    "items": [
+     "Tap: jump"
+    ]
+   }
+  ],
+  "role": [
+   "I worked as a Gameplay Programmer on Labrun, built in Unity with C#.",
+   "I was mainly responsible for character movement, the character evolution system, skills and version control.",
+   "I collaborated with the team using Git/GitHub for version control and Jira for task tracking."
+  ],
+  "result": {
+   "text": "This was the 2nd game project of my Game Programming course at FutureGames Warsaw. Out of 12 groups of 12-13 people, Labrun was selected 3rd place.",
+   "links": [
+    {
+     "label": "FutureGames post",
+     "url": "https://www.linkedin.com/posts/futuregamespoland_gamedevschool-videogames-gameschool-activity-7431987055632683008-EYtp"
+    },
+    {
+     "label": "Result announcement",
+     "url": "https://www.linkedin.com/posts/brossion_gamedevschool-videogames-gameschool-activity-7432006307211190273-t4rg"
+    }
+   ]
+  },
+  "tr": {
+   "desc": [
+    "Koş. Zıpla. Hayatta kal.",
+    "Bu bağımlılık yapıcı sonsuz koşu oyununda kötü bilim insanlarının acımasız deneylerinden kaç! 3 farklı biyomda koş: buzul tundra, çöl kumları ve sık orman.",
+    "Eşsiz hayvan füzyonu yetenekleriyle ölümcül engellerden kaç. Yetenek açmak için 2 hayvanı birleştir, para topla, yetenek ağacını geliştir ve rekorunu kır."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "3 benzersiz biyom: her birinin kendine özgü görselleri ve engelleri var",
+      "Hayvan füzyonu sistemi: oyunun gidişatını değiştiren yetenekler için 2 hayvanı karıştır",
+      "Prosedürel engeller: hiçbir koşu bir diğerine benzemez",
+      "Para topla ve yetenek ağacında ilerle: hayvanları geliştir"
+     ]
+    },
+    {
+     "h": "Kontroller",
+     "items": [
+      "Dokun: zıpla"
+     ]
+    }
+   ],
+   "role": [
+    "Labrun'da Gameplay Programcısı olarak çalıştım; oyun Unity ve C# ile yapıldı.",
+    "Başlıca sorumluluklarım karakter hareketi, karakter evrim sistemi, yetenekler ve sürüm kontrolüydü.",
+    "Takımla sürüm kontrolü için Git/GitHub, görev takibi için Jira kullanarak iş birliği yaptım."
+   ],
+   "result": {
+    "text": "Bu, FutureGames Varşova'daki Oyun Programlama kursumun 2. oyun projesiydi. Her biri 12-13 kişilik 12 grup arasından Labrun 3. seçildi.",
+    "links": [
+     {
+      "label": "FutureGames post",
+      "url": "https://www.linkedin.com/posts/futuregamespoland_gamedevschool-videogames-gameschool-activity-7431987055632683008-EYtp"
+     },
+     {
+      "label": "Result announcement",
+      "url": "https://www.linkedin.com/posts/brossion_gamedevschool-videogames-gameschool-activity-7432006307211190273-t4rg"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "slug": "to-bee-or-not-to-bee",
+  "title": "To Bee or Not to Bee",
+  "url": "https://futuregames.itch.io/to-bee-or-not-to-bee",
+  "pitch": {
+   "en": "Guide the Queen Bee through a polluted world and rebuild her swarm.",
+   "tr": "Kirlenmiş bir dünyada Kraliçe Arı'yı yönlendir ve kolonisini yeniden kur."
+  },
+  "award": {
+   "en": "4th place at FutureGames Warsaw Jury Day",
+   "tr": "FutureGames Varşova Jury Day dördüncüsü"
+  },
+  "tech": [
+   "Unity",
+   "C#",
+   "Git",
+   "Jira"
+  ],
+  "images": [
+   "/img/to-bee-or-not-to-bee-1.webp",
+   "/img/to-bee-or-not-to-bee-2.webp"
+  ],
+  "desc": [
+   "In a world where the natural ecosystem is buckling under the weight of human impact, the bee population faces collapse. Toxic waste spills into meadows, industrial drones hover menacingly above, and flowers once rich with pollen now bloom with poison.",
+   "Amid the chaos, the Queen Bee must plot a path forward and protect her colony, and with it the biodiversity they protect.",
+   "To restore the bee ecosystem, the Queen must navigate a world transformed by pollution, deforestation and mechanical hazards. Every worker bee she rescues is a step toward rebuilding the hive. The world needs its bees, and they need you.",
+   "The more bees you gather, the stronger your swarm becomes and the higher your score, but the world grows ever more dangerous as humanity's imprint tightens around you. Every second counts."
+  ],
+  "sections": [
+   {
+    "h": "Overview",
+    "text": "You control the Queen Bee, gliding through a hazardous environment as you embark on a mission to:",
+    "items": [
+     "Collect worker bees from hives and surviving flowers to rebuild your swarm",
+     "Dodge incoming threats including industrial drones and poisoned flora",
+     "Maintain your swarm's size, with each bee acting as a shield and increasing your score",
+     "Collect power-ups in the form of coin tokens with the bee symbol, which grant temporary immunity to the Queen Bee and her swarm against each threat",
+     "Survive as long as possible in a test of speed, skill and quick reactions"
+    ]
+   },
+   {
+    "h": "Controls",
+    "items": [
+     "Mouse movement: move the Queen Bee across the screen",
+     "Left click: dash, a short burst forward to dodge obstacles or escape danger"
+    ]
+   },
+   {
+    "h": "Collect bees",
+    "items": [
+     "Flowers give 0-2 bees randomly",
+     "Hives give 5-7 bees randomly"
+    ]
+   },
+   {
+    "h": "Collect power-ups",
+    "items": [
+     "Increase the Queen Bee's movement speed",
+     "Build immunity against each obstacle or threat"
+    ]
+   },
+   {
+    "h": "Avoid obstacles",
+    "items": [
+     "Drones (smoke): drop smoke bombs that block a lane",
+     "Drones (direct): fly straight toward you",
+     "Branches: appear in small, medium and large lengths and block paths",
+     "Poisonous flowers: look normal but act as traps"
+    ]
+   },
+   {
+    "h": "Damage and survival",
+    "items": [
+     "1st hit: the Queen Bee becomes dizzy",
+     "2nd hit while dizzy: the Queen Bee dies",
+     "Final score = number of bees alive"
+    ]
+   }
+  ],
+  "role": [
+   "I worked as a Programmer on To Bee or Not to Bee, built in Unity with C#.",
+   "I was mainly responsible for the environment and obstacle placement, and version control.",
+   "I collaborated with the team using Git/GitHub for version control and Jira for task tracking."
+  ],
+  "result": {
+   "text": "This was the 1st game project of my Game Programming course at FutureGames Warsaw. It took 4 weeks in total, and out of 12 groups of 12-13 people, To Bee or Not to Bee was selected 4th place on Jury Day.",
+   "links": [
+    {
+     "label": "Jury Day post",
+     "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+    }
+   ]
+  },
+  "tr": {
+   "desc": [
+    "Doğal ekosistemin insan etkisinin ağırlığı altında çöktüğü bir dünyada arı nüfusu yok olma tehlikesiyle karşı karşıya. Zehirli atıklar çayırlara sızıyor, endüstriyel dronlar tehditkâr biçimde havada geziniyor ve bir zamanlar polenle dolu olan çiçekler artık zehirle açıyor.",
+    "Bu kaosun ortasında Kraliçe Arı kendine bir yol çizmeli; kolonisini ve onunla birlikte korudukları biyoçeşitliliği korumalı.",
+    "Arı ekosistemini yeniden kurmak için Kraliçe, kirlilik, ormansızlaşma ve mekanik tehlikelerle dönüşmüş bir dünyada ilerlemeli. Kurtardığı her işçi arı, kovanı yeniden inşa etmeye atılmış bir adım. Dünyanın arılara ihtiyacı var, arıların da sana.",
+    "Ne kadar çok arı toplarsan sürün o kadar güçlenir ve skorun o kadar yükselir; ama insanlığın izi çevrene daraldıkça dünya da giderek tehlikeli hale gelir. Her saniye önemli."
+   ],
+   "sections": [
+    {
+     "h": "Genel bakış",
+     "text": "Tehlikeli bir ortamda süzülen Kraliçe Arı'yı kontrol ediyorsun; görevin:",
+     "items": [
+      "Sürünü yeniden kurmak için kovanlardan ve hayatta kalan çiçeklerden işçi arı topla",
+      "Endüstriyel dronlar ve zehirli bitkiler gibi gelen tehditlerden kaç",
+      "Sürünün büyüklüğünü koru; her arı bir kalkan görevi görür ve skorunu artırır",
+      "Arı sembollü jeton biçimindeki güçlendirmeleri topla; bunlar Kraliçe Arı'ya ve sürüsüne her tehdide karşı geçici dokunulmazlık sağlar",
+      "Hız, beceri ve çabuk refleks testinde olabildiğince uzun hayatta kal"
+     ]
+    },
+    {
+     "h": "Kontroller",
+     "items": [
+      "Fare hareketi: Kraliçe Arı'yı ekranda hareket ettir",
+      "Sol tık: atılma (kısa bir ileri hamle); engellerden kaçmak veya tehlikeden uzaklaşmak için kullan"
+     ]
+    },
+    {
+     "h": "Arı topla",
+     "items": [
+      "Çiçekler rastgele 0-2 arı verir",
+      "Kovanlar rastgele 5-7 arı verir"
+     ]
+    },
+    {
+     "h": "Güçlendirmeleri topla",
+     "items": [
+      "Kraliçe Arı'nın hareket hızını artırır",
+      "Her engele veya tehdide karşı dokunulmazlık sağlar"
+     ]
+    },
+    {
+     "h": "Engellerden kaç",
+     "items": [
+      "Dronlar (duman): bir şeridi kapatan duman bombaları bırakır",
+      "Dronlar (doğrudan): doğrudan sana doğru uçar",
+      "Dallar: küçük, orta ve büyük uzunluklarda çıkar ve yolları kapatır",
+      "Zehirli çiçekler: normal görünür ama tuzak gibi davranır"
+     ]
+    },
+    {
+     "h": "Hasar ve hayatta kalma",
+     "items": [
+      "1. darbe: Kraliçe Arı sersemler",
+      "Sersemken 2. darbe: Kraliçe Arı ölür",
+      "Final skoru = hayatta kalan arı sayısı"
+     ]
+    }
+   ],
+   "role": [
+    "To Bee or Not to Bee'de Programcı olarak çalıştım; oyun Unity ve C# ile yapıldı.",
+    "Başlıca sorumluluklarım ortam ve engel yerleşimi ile sürüm kontrolüydü.",
+    "Takımla sürüm kontrolü için Git/GitHub, görev takibi için Jira kullanarak iş birliği yaptım."
+   ],
+   "result": {
+    "text": "Bu, FutureGames Varşova'daki Oyun Programlama kursumun 1. oyun projesiydi. Toplam 4 hafta sürdü ve her biri 12-13 kişilik 12 grup arasından To Bee or Not to Bee, Jury Day'de 4. seçildi.",
+    "links": [
+     {
+      "label": "Jury Day post",
+      "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "slug": "zomvid19",
+  "title": "Zomvid-19",
+  "url": "https://futuregames.itch.io/zomvid19",
+  "pitch": {
+   "en": "Prepare your defenses by day and survive zombie hordes at night.",
+   "tr": "Gündüz savunmanı hazırla, geceleri zombi sürülerine karşı hayatta kal."
+  },
+  "award": {
+   "en": "3rd place at FutureGames Warsaw Jury Day",
+   "tr": "FutureGames Varşova Jury Day üçüncüsü"
+  },
+  "tech": [
+   "Unreal Engine 5",
+   "Blueprints",
+   "Git",
+   "Jira"
+  ],
+  "images": [
+   "/img/zomvid19-1.webp",
+   "/img/zomvid19-2.webp",
+   "/img/zomvid19-3.webp",
+   "/img/zomvid19-4.webp"
+  ],
+  "desc": [
+   "Survive the apocalypse by preparing your defenses during the day, to fight zombie hordes at night. Do you have what it takes to survive?"
+  ],
+  "sections": [
+   {
+    "h": "Key features",
+    "items": [
+     "Scavenge: Search the environment for randomized loot drops. Every run offers new survival opportunities.",
+     "Fortify: Build your own defense. Manually place furniture and fix them in place to create a strong barricade. Craft and set deadly traps.",
+     "Day and night cycle: Plan your strategy during the day, because the horde gets aggressive when the sun goes down.",
+     "Power management: Keep the lights on! Manage your base's power supply to keep your defenses running through the dark."
+    ]
+   }
+  ],
+  "role": [
+   "I worked as a Gameplay Programmer on Zomvid-19.",
+   "I was mainly responsible for object carry, rotation and throw, damage, supply drops, the zombie navigation system, game performance and version control.",
+   "I collaborated with the team using Git/GitHub for version control and Jira for task tracking."
+  ],
+  "result": {
+   "text": "This was the 4th game project of my Game Programming course at FutureGames Warsaw. It took 8 weeks in total, and out of 12 groups of 12-13 people, Zomvid-19 was selected 3rd place on Jury Day.",
+   "links": [
+    {
+     "label": "Jury Day post",
+     "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+    }
+   ]
+  },
+  "tr": {
+   "desc": [
+    "Kıyameti, gündüz savunmanı hazırlayıp geceleri zombi sürülerine karşı savaşarak atlat. Hayatta kalmak için gereken şeye sahip misin?"
+   ],
+   "sections": [
+    {
+     "h": "Öne çıkan özellikler",
+     "items": [
+      "Ganimet ara: Rastgele eşya düşen ortamı ara. Her oyun yeni hayatta kalma fırsatları sunar.",
+      "Güçlendir: Kendi savunmanı kur. Mobilyaları elle yerleştir ve sağlam bir barikat oluşturmak için yerlerine sabitle. Ölümcül tuzaklar üret ve kur.",
+      "Gece-gündüz döngüsü: Stratejini gündüz planla, çünkü güneş batınca sürü saldırganlaşır.",
+      "Güç yönetimi: Işıkları açık tut! Savunmanın karanlıkta da çalışması için üssünün elektrik kaynağını yönet."
+     ]
+    }
+   ],
+   "role": [
+    "Zomvid-19'da Gameplay Programcısı olarak çalıştım.",
+    "Başlıca sorumluluklarım obje taşıma, döndürme ve fırlatma, hasar, malzeme düşürme (supply drop), zombi navigasyon sistemi, oyun performansı ve sürüm kontrolüydü.",
+    "Takımla sürüm kontrolü için Git/GitHub, görev takibi için Jira kullanarak iş birliği yaptım."
+   ],
+   "result": {
+    "text": "Bu, FutureGames Varşova'daki Oyun Programlama kursumun 4. oyun projesiydi. Toplam 8 hafta sürdü ve her biri 12-13 kişilik 12 grup arasından Zomvid-19, Jury Day'de 3. seçildi.",
+    "links": [
+     {
+      "label": "Jury Day post",
+      "url": "https://www.linkedin.com/posts/futuregamespoland_gamedeveducation-indiegames-videogames-activity-7479857015708778497-tTOR"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "slug": "castle-defender",
+  "title": "Castle Defender",
+  "url": "",
+  "pitch": {
+   "en": "A tower defense game built from scratch in Unreal Engine 5.",
+   "tr": "Unreal Engine 5 ile sıfırdan yapılmış bir kule savunma oyunu."
+  },
+  "tech": [
+   "Unreal Engine 5",
+   "Blueprints",
+   "C++"
+  ],
+  "built": {
+   "en": [
+    "Enemy AI with NavMesh pathfinding",
+    "Multiple tower types and wave spawning",
+    "Economy, HUD and win/lose screens",
+    "C++ camera system and packaged build"
+   ],
+   "tr": [
+    "NavMesh yol bulma ile düşman yapay zekâsı",
+    "Birden fazla kule türü ve dalga sistemi",
+    "Ekonomi, HUD ve kazanma/kaybetme ekranları",
+    "C++ kamera sistemi ve paketlenmiş build"
+   ]
+  },
+  "images": [
+   "/img/castle-defender-1.webp",
+   "/img/castle-defender-2.webp",
+   "/img/castle-defender-3.webp"
+  ],
+  "desc": [
+   "Castle Defender is a tower defense game I built from scratch in Unreal Engine 5. You place towers on the field to defend your castle.",
+   "There are three tower types you can buy with gold: Arrow (50g), Cannon (150g) and Frost (100g). The HUD shows your gold and your score."
+  ],
+  "sections": [
+   {
+    "h": "Controls",
+    "items": [
+     "P: pause",
+     "W, A, S, D: camera movement",
+     "1, 2, 3: tower type selection",
+     "Mouse: tower placement"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Castle Defender, Unreal Engine 5 ile sıfırdan yaptığım bir kule savunma oyunu. Kaleni savunmak için sahaya kuleler yerleştiriyorsun.",
+    "Altınla satın alabileceğin üç kule türü var: Arrow (50g), Cannon (150g) ve Frost (100g). Ekranda altının ve skorun görünür."
+   ],
+   "sections": [
+    {
+     "h": "Kontroller",
+     "items": [
+      "P: duraklat",
+      "W, A, S, D: kamera hareketi",
+      "1, 2, 3: kule türü seçimi",
+      "Fare: kule yerleştirme"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "prop-hunt",
+  "title": "Prop Hunt",
+  "url": "",
+  "pitch": {
+   "en": "A multiplayer Prop Hunt game for two or more players over Steam.",
+   "tr": "Steam üzerinden iki veya daha fazla oyuncuyla oynanan çok oyunculu Prop Hunt oyunu."
+  },
+  "tech": [
+   "Unreal Engine 5.6.1",
+   "C++",
+   "Steam Online Subsystem"
+  ],
+  "images": [
+   "/img/prop-hunt-1.webp",
+   "/img/prop-hunt-2.webp"
+  ],
+  "desc": [
+   "A budget Prop Hunt multiplayer game for two or more players, built for the Network Programming course in Unreal Engine 5.6.1. Hunters shoot, hiders morph into props, and everything is validated by the server."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Lobby with a ready-up system",
+     "Hunter and hider roles: hunters fire, hiders morph into props",
+     "Hiders-left counter and round flow",
+     "Custom C++ session subsystem to create and join sessions over Steam",
+     "Server-validated gameplay"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "İki veya daha fazla oyuncu için, Network Programming dersinde Unreal Engine 5.6.1 ile geliştirilmiş, bütçe dostu bir çok oyunculu Prop Hunt oyunu. Avcılar ateş eder, saklananlar nesnelere dönüşür ve her şey sunucu tarafından doğrulanır."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Hazır olma (ready) sistemli lobi",
+      "Avcı ve saklanan rolleri: avcılar ateş eder, saklananlar nesneye dönüşür",
+      "Kalan saklanan sayacı ve tur akışı",
+      "Steam üzerinden oturum oluşturma ve katılma için özel C++ session subsystem",
+      "Sunucu tarafından doğrulanan oynanış"
+     ]
+    }
+   ]
+  },
+  "github": "https://github.com/Corciuz/PropHunt"
+ },
+ {
+  "slug": "dotsengine",
+  "title": "DotsEngine",
+  "url": "",
+  "pitch": {
+   "en": "A C++ and OpenGL bouncing-sphere simulation optimized to hit strict performance targets.",
+   "tr": "Sıkı performans hedeflerine ulaşacak şekilde optimize edilmiş C++ ve OpenGL zıplayan küre simülasyonu."
+  },
+  "tech": [
+   "C++",
+   "OpenGL",
+   "Multithreading"
+  ],
+  "award": {
+   "en": "Assignment performance targets achieved",
+   "tr": "Ödev performans hedeflerine ulaşıldı"
+  },
+  "images": [
+   "/img/dotsengine-1.webp",
+   "/img/dotsengine-2.webp"
+  ],
+  "desc": [
+   "For the Computer Technology course at FutureGames, we were given a small C++ engine that simulates thousands of bouncing, colliding dots. The job was to make it fast."
+  ],
+  "sections": [
+   {
+    "h": "The task",
+    "text": "The targets were:",
+    "items": [
+     "Pass: 15,000 dots at 60-100 FPS, under 200 MB of memory, no leaks",
+     "Pass with distinction: 40,000 dots at 60-100 FPS, under 300 MB, plus an octree and multithreading"
+    ]
+   },
+   {
+    "h": "The result",
+    "text": "Measured with the in-app profiler. Memory stays almost flat as the dot count grows.",
+    "table": {
+     "head": [
+      "",
+      "Before",
+      "After"
+     ],
+     "rows": [
+      [
+       "15,000 dots",
+       "–",
+       "201 FPS, 157 MB"
+      ],
+      [
+       "40,000 dots",
+       "–",
+       "80 FPS, 157 MB"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What I changed",
+    "items": [
+     "Instanced rendering",
+     "A flat-array spatial grid for collision lookups",
+     "Elastic collision response",
+     "Multithreaded movement"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "FutureGames'teki Bilgisayar Teknolojisi dersi için bize, binlerce zıplayan ve çarpışan noktayı simüle eden küçük bir C++ motoru verildi. Görev onu hızlandırmaktı."
+   ],
+   "sections": [
+    {
+     "h": "Görev",
+     "text": "Hedefler şunlardı:",
+     "items": [
+      "Geçer: 15.000 nokta, 60-100 FPS, 200 MB altında bellek, bellek sızıntısı yok",
+      "Üstün başarıyla geçer (distinction): 40.000 nokta, 60-100 FPS, 300 MB altında, ayrıca octree ve çoklu iş parçacığı"
+     ]
+    },
+    {
+     "h": "Sonuç",
+     "text": "Uygulama içi profiler ile ölçüldü. Nokta sayısı arttıkça bellek neredeyse sabit kalıyor.",
+     "table": {
+      "head": [
+       "",
+       "Önce",
+       "Sonra"
+      ],
+      "rows": [
+       [
+        "15.000 nokta",
+        "–",
+        "201 FPS, 157 MB"
+       ],
+       [
+        "40.000 nokta",
+        "–",
+        "80 FPS, 157 MB"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Ne değiştirdim",
+     "items": [
+      "Instanced rendering",
+      "Çarpışma sorguları için düz diziyle uzamsal grid",
+      "Elastik çarpışma tepkisi",
+      "Çok iş parçacıklı hareket"
+     ]
+    }
+   ]
+  },
+  "github": "https://github.com/Corciuz/dotsEngine"
+ },
+ {
+  "slug": "realm-rush",
+  "title": "Realm Rush",
+  "url": "",
+  "github": "https://github.com/Corciuz/RealmRush",
+  "pitch": {
+   "en": "A tower defense game where AI enemies find a new route when you block their path.",
+   "tr": "Yolları kapatıldığında yeni bir rota bulan yapay zekâlı düşmanların olduğu bir kule savunma oyunu."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/realm-rush-1.webp",
+   "/img/realm-rush-2.webp",
+   "/img/realm-rush-3.webp"
+  ],
+  "desc": [
+   "Realm Rush is a tower defense game I made in Unity. Two castles face each other across a forest, and the enemies are controlled by AI that finds its own way across the map.",
+   "The main idea is the pathfinding: if you block the enemies' path, they don't get stuck. They find another route instead, so where you place your defenses changes how the enemies move."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "AI enemies with dynamic pathfinding: when their path is blocked, they find another route",
+     "Tower defense gameplay with a gold counter on the HUD",
+     "Two castles on a forest map"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Realm Rush, Unity ile yaptığım bir kule savunma oyunu. İki kale bir ormanın iki ucunda karşı karşıya duruyor ve düşmanlar, haritada kendi yolunu bulan yapay zekâ ile kontrol ediliyor.",
+    "Asıl fikir yol bulma: düşmanların yolunu kapatırsan takılıp kalmıyorlar, bunun yerine başka bir rota buluyorlar. Yani savunmanı nereye kurduğun düşmanların nasıl hareket ettiğini değiştiriyor."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Dinamik yol bulma ile yapay zekâlı düşmanlar: yolları kapatıldığında başka bir rota bulurlar",
+      "Ekranda altın sayacı olan kule savunma oynanışı",
+      "Orman haritasında iki kale"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "bob-the-adventurer",
+  "title": "Bob the Adventurer",
+  "url": "",
+  "github": "https://github.com/Corciuz/BobTheAdventurer",
+  "pitch": {
+   "en": "A 2D adventure game where Bob shoots enemies and collects items.",
+   "tr": "Bob'un düşmanları vurduğu ve eşya topladığı 2D macera oyunu."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/bob-the-adventurer-1.webp",
+   "/img/bob-the-adventurer-2.webp",
+   "/img/bob-the-adventurer-3.webp",
+   "/img/bob-the-adventurer-4.webp",
+   "/img/bob-the-adventurer-5.webp"
+  ],
+  "desc": [
+   "Bob the Adventurer is a 2D adventure game I made in Unity. Bob explores cave-like levels, shoots the enemies in his way and picks up collectibles.",
+   "Controls: move with W, A, S and D, jump with Space and shoot with the mouse."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Shooting: Bob can shoot the enemies",
+     "Collectibles: coins to pick up",
+     "Ladders, spikes and slime enemies in the levels",
+     "Score display, main menu, controls screen and game over screen"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Bob the Adventurer, Unity ile yaptığım 2D bir macera oyunu. Bob mağara benzeri seviyeleri keşfediyor, yoluna çıkan düşmanları vuruyor ve toplanabilir eşyaları topluyor.",
+    "Kontroller: W, A, S, D ile hareket, Space ile zıplama, fare ile ateş etme."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Ateş etme: Bob düşmanları vurabilir",
+      "Toplanabilir eşyalar: toplanacak altınlar",
+      "Seviyelerde merdivenler, dikenler ve balçık düşmanlar",
+      "Skor göstergesi, ana menü, kontrol ekranı ve oyun bitti ekranı"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "snow-boarder",
+  "title": "Snow Boarder",
+  "url": "",
+  "github": "https://github.com/Corciuz/Snow-Boarder",
+  "pitch": {
+   "en": "A snowboarding game where you control rotation and speed but can never stop.",
+   "tr": "Dönüşü ve hızı kontrol ettiğin ama asla duramadığın bir snowboard oyunu."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/snow-boarder-1.webp",
+   "/img/snow-boarder-2.webp",
+   "/img/snow-boarder-3.webp"
+  ],
+  "desc": [
+   "Snow Boarder is a snowboarding game I made in Unity. You control the rotation and the speed of the character, but you can't stop.",
+   "The goal is to reach the finish line without hitting your head on the ground."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Control the rotation and the speed of the snowboarder",
+     "No brakes: the character never stops",
+     "Reach the finish line without landing on your head",
+     "Main menu and game over screen"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Snow Boarder, Unity ile yaptığım bir snowboard oyunu. Karakterin dönüşünü ve hızını kontrol ediyorsun ama duramıyorsun.",
+    "Amaç, başını yere çarpmadan bitiş çizgisine ulaşmak."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Snowboardcunun dönüşünü ve hızını kontrol et",
+      "Fren yok: karakter asla durmaz",
+      "Başın üstüne düşmeden bitiş çizgisine ulaş",
+      "Ana menü ve oyun bitti ekranı"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "project-boost",
+  "title": "Project Boost",
+  "url": "",
+  "github": "https://github.com/Corciuz/ProjectBoost",
+  "pitch": {
+   "en": "Fly a rocket by controlling its rotation and booster and reach the end point.",
+   "tr": "Roketin dönüşünü ve itici gücünü kontrol ederek bitiş noktasına ulaş."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/project-boost-1.webp",
+   "/img/project-boost-2.webp",
+   "/img/project-boost-3.webp",
+   "/img/project-boost-4.webp"
+  ],
+  "desc": [
+   "Project Boost (Rocket Man) is a 3D game I made in Unity. The player controls the rotation of the rocket and its booster, and the goal is to reach the end point of the level.",
+   "Colored pads mark points in each level, and a fuel counter is shown in the corner of the screen."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Control the rocket's rotation and booster",
+     "Reach the end point of each level",
+     "Fuel counter on the HUD",
+     "Levels with different color themes (red and blue)",
+     "Main menu and death screen"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Project Boost (Rocket Man), Unity ile yaptığım 3D bir oyun. Oyuncu roketin dönüşünü ve itici gücünü kontrol ediyor; amaç seviyenin bitiş noktasına ulaşmak.",
+    "Her seviyede renkli pedler önemli noktaları işaretliyor ve ekranın köşesinde yakıt sayacı görünüyor."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Roketin dönüşünü ve itici gücünü kontrol et",
+      "Her seviyenin bitiş noktasına ulaş",
+      "Ekranda yakıt sayacı",
+      "Farklı renk temalı seviyeler (kırmızı ve mavi)",
+      "Ana menü ve ölüm ekranı"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "lazer-defender",
+  "title": "Lazer Defender",
+  "url": "",
+  "github": "https://github.com/Corciuz/Lazer_Defender",
+  "pitch": {
+   "en": "A retro arcade space shooter where you survive waves of enemies.",
+   "tr": "Düşman dalgalarına karşı hayatta kaldığın retro arcade uzay nişancı oyunu."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/lazer-defender-1.webp",
+   "/img/lazer-defender-2.webp",
+   "/img/lazer-defender-3.webp",
+   "/img/lazer-defender-4.webp"
+  ],
+  "desc": [
+   "Lazer Defender: Protector of Earth is a retro-style arcade game I made in Unity. You fly a ship at the bottom of the screen and survive waves of enemy ships by shooting them or moving out of the way.",
+   "The game has a health bar, a score counter and a neon retro look, with a game over screen that shows your final score."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "Survive waves of enemies",
+     "Shoot the enemies or dodge their lasers",
+     "Health bar and score counter",
+     "Retro neon UI, main menu and game over screen with your final score"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Lazer Defender: Protector of Earth, Unity ile yaptığım retro tarzı bir arcade oyunu. Ekranın altındaki gemiyi uçuruyor, düşman gemisi dalgalarına ateş ederek ya da yoldan çekilerek hayatta kalıyorsun.",
+    "Oyunda bir can barı, skor sayacı ve neon retro görünüm var; oyun bitti ekranı final skorunu gösteriyor."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Düşman dalgalarına karşı hayatta kal",
+      "Düşmanları vur ya da lazerlerinden kaç",
+      "Can barı ve skor sayacı",
+      "Retro neon arayüz, ana menü ve final skorunu gösteren oyun bitti ekranı"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "slug": "zombie-runner",
+  "title": "Zombie Runner",
+  "url": "",
+  "github": "https://github.com/Corciuz/ZombieRunner",
+  "pitch": {
+   "en": "A first-person zombie survival shooter: run or shoot to survive.",
+   "tr": "Birinci şahıs zombi hayatta kalma oyunu: hayatta kalmak için kaç ya da ateş et."
+  },
+  "tech": [
+   "Unity",
+   "C#"
+  ],
+  "images": [
+   "/img/zombie-runner-1.webp",
+   "/img/zombie-runner-2.webp",
+   "/img/zombie-runner-3.webp"
+  ],
+  "desc": [
+   "Zombie Runner is a first-person zombie survival game I made in Unity. The player is out in a forest at night and has to survive the zombies by running away or shooting them with a pistol.",
+   "When a zombie gets to you, blood splatters across the screen and you get a death screen where you can play again or quit."
+  ],
+  "sections": [
+   {
+    "h": "Features",
+    "items": [
+     "First-person shooting with a pistol",
+     "Zombies in a night forest",
+     "Run or fight to survive",
+     "Blood splatter effect and death screen"
+    ]
+   }
+  ],
+  "tr": {
+   "desc": [
+    "Zombie Runner, Unity ile yaptığım birinci şahıs bir zombi hayatta kalma oyunu. Oyuncu gece bir ormanda; zombilerden kaçarak ya da tabancayla vurarak hayatta kalmalı.",
+    "Bir zombi sana ulaştığında ekran kana bulanıyor ve yeniden oynayabileceğin ya da çıkabileceğin bir ölüm ekranı geliyor."
+   ],
+   "sections": [
+    {
+     "h": "Özellikler",
+     "items": [
+      "Tabancayla birinci şahıs nişancı oynanışı",
+      "Gece ormanında zombiler",
+      "Hayatta kalmak için kaç ya da savaş",
+      "Kan sıçrama efekti ve ölüm ekranı"
+     ]
+    }
+   ]
+  }
+ }
+]
